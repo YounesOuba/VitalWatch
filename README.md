@@ -1,4 +1,19 @@
 # Welcome to your Lovable project
+# vitalwatch-app
+
+## 🔹 1. Target Audience & Use Cases
+
+**Target Audience:**
+- Patients & Individuals: For personal health tracking, early detection of anomalies, and sharing data with healthcare providers.
+- Healthcare Professionals: For remote monitoring of patients, quick access to vital data, and proactive intervention.
+- Caregivers & Families: To monitor loved ones’ health status and receive alerts for critical changes.
+- Institutions: Clinics, hospitals, and pharmacies can use the app for patient management and data collection.
+
+**Use Cases:**
+- Continuous monitoring of heart rate and temperature for chronic patients.
+- Real-time location tracking for elderly or at-risk individuals.
+- Alerting caregivers or medical staff in case of abnormal readings.
+- Secure sharing of health data with authorized professionals.
 
 ## Project info
 
@@ -65,6 +80,17 @@ This project is built with:
 Simply open [Lovable](https://lovable.dev/projects/c25fd591-b0e3-437b-921e-761d63671c26) and click on Share -> Publish.
 
 ## Can I connect a custom domain to my Lovable project?
+
+## 🔹 6. Future Roadmap
+
+- Integration with wearable devices (smartwatches, fitness bands)
+- AI-powered health analytics and predictive alerts
+- Mobile app version for iOS and Android
+- Multi-language support
+- Telemedicine features (video calls, chat with doctors)
+- Expanded data visualization and export options
+- Community and support forums
+
 
 Yes, you can!
 
